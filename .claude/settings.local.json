@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(Start-Sleep -Seconds 60; curl.exe -sS -o NUL -w \"HTTP %{http_code}`n\" https://10xsystemanticity.radoslawkopec93.workers.dev/)",
+      "PowerShell(curl.exe -v --tlsv1.2 --tls-max 1.2 -sS -o NUL -w \"HTTP %{http_code}`n\" https://10xsystemanticity.radoslawkopec93.workers.dev/ 2>&1 | Select-Object -Last 30)"
+    ]
+  }
+}
