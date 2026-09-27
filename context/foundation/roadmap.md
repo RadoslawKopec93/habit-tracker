@@ -3,7 +3,7 @@ project: "10xsysteMANticity"
 version: 1
 status: draft
 created: 2026-09-25
-updated: 2026-09-25
+updated: 2026-09-27
 prd_version: 1
 main_goal: low-complexity
 top_blocker: time
@@ -41,7 +41,7 @@ Staying systematic about a personal habit is hard: without a visible, low-fricti
 
 | ID   | Change ID                    | Outcome (user can …)                                                              | Prerequisites | PRD refs                    | Status   |
 | ---- | ----------------------------- | ----------------------------------------------------------------------------------- | -------------- | ---------------------------- | -------- |
-| F-01 | cases-data-foundation          | (foundation) private, per-user `cases` table with RLS exists                        | —              | Access Control, Guardrails   | ready    |
+| F-01 | cases-data-foundation          | (foundation) private, per-user `cases` table with RLS exists                        | —              | Access Control, Guardrails   | planning |
 | S-01 | create-case-with-schedule      | create a case (avoidance or pursuit), naming it and picking scheduled days          | F-01           | FR-003, FR-004, FR-005       | proposed |
 | S-02 | mark-tile-with-comment         | view a case's tile calendar, mark a tile (hover/tap, editable within 48h), comment  | S-01           | FR-006, FR-007, FR-008, FR-011, US-01 | proposed |
 | S-05 | delete-or-complete-case        | permanently delete a case, or mark it done instead                                  | S-01           | FR-010, FR-012               | proposed |
@@ -84,7 +84,7 @@ Foundations below assume these are present and do NOT re-scaffold them.
 - **Blockers:** —
 - **Unknowns:** —
 - **Risk:** Getting per-user RLS right before any real case data exists is safer than retrofitting a privacy policy onto live rows later — the PRD's explicit privacy Guardrail makes this the one piece of Data worth investing in deeply, per the interview.
-- **Status:** ready
+- **Status:** planning
 
 ## Slices
 
